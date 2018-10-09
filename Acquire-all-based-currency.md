@@ -1,0 +1,24 @@
+Request description: Acquire all based currency data (BTC, ETH, USDT, DOGE)
+
+Request type: GET
+
+Signature required: No
+
+Request Url: https://www.catex.io/api/token/baseCurrency
+
+Example: 
+```
+# Request
+GET https://www.catex.io/api/volume?baseCurrency=BTC
+
+# Response
+{
+    "code": 0, 
+    "data": [
+        "BTC", 
+        "ETH", 
+        "USDT", 
+        "DOGE"
+    ], 
+    "message": null
+} 

@@ -1,1 +1,7 @@
-Welcome to the catex_exchange_api wiki!
+Market API
+
+Acquire Market List
+Acquire Market Statistics
+Acquire Market Depth
+Acquire Latest Transaction Data
+Acquire K-Line Data

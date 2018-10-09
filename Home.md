@@ -4,7 +4,7 @@ Currently only market API are available. The account API and trading API will be
 
 ***
 
-Market API
+**Market API**
 
 * Acquire all based currency
 * Acquire all currencies

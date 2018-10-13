@@ -1,3 +1,5 @@
+This API is used for get all based currency of Catex, Currently There are four based currencies. They are BTC, ETH, USDT, DOGE
+
 Request description: Acquire all based currency data (BTC, ETH, USDT, DOGE)
 
 Request type: GET

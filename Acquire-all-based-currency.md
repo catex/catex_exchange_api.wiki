@@ -1,4 +1,4 @@
-```This API is used for get all based currency of Catex, Currently There are four based currencies. They are BTC, ETH, USDT, DOGE```
+``This API is used for get all based currency of Catex, Currently There are four based currencies. They are BTC, ETH, USDT, DOGE``
 
 Request description: Acquire all based currency data (BTC, ETH, USDT, DOGE)
 
@@ -8,10 +8,12 @@ Signature required: No
 
 Request Url: https://www.catex.io/api/token/baseCurrency
 
+Parameter: None
+
 Example: 
 ```
 # Request
-GET https://www.catex.io/api/volume?baseCurrency=BTC
+GET https://www.catex.io/api/token/baseCurrency
 
 # Response
 {

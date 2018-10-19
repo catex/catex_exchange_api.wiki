@@ -15,6 +15,8 @@ Parameter:
 
 Request Url: https://www.catex.io/api/token?pair=ETH/BTC
 
+Response type: JSON Object
+
 Response Description:
 
 | Field  | Description |

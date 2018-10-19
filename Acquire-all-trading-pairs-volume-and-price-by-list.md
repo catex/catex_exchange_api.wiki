@@ -17,7 +17,7 @@ Parameter:
 
 Request Url: https://www.catex.io/api/token/list?baseCurrency=BTC&page=1&pageSize=10
 
-Response type: Json Array
+Response type: JSON Array
 
 Response Description:
 

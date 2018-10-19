@@ -1,10 +1,33 @@
+_This API is used for get price and volume for specific trading pair. for example, if we want to get LTC/BTC price and 24 hour volume. We could use this API (all trading pairs could be get by this api :)_
+***
+
 Request description: Acquire specific trading pair volume and price
 
 Request type: GET
 
 Signature required: No
 
+Parameter: 
+
+| Name  | Value (Example) | Mandatory |
+| ------------- | ------------- |------------- |
+| pair  | LTC/BTC | Yes  |
+
 Request Url: https://www.catex.io/api/token?pair=ETH/BTC
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| volume24HoursByBaseCurrency  | 24 hour volume in form of base currency |
+| volume24HoursByUSD  | 24 hour volume in form of USD |
+| priceByUSD  | current price in form of USD |
+| priceByBaseCurrency  | current price in form of base currency |
+| currency  | current currency |
+| baseCurrency  | base currency |
+| pair  | current pair |
+| percentageInTotalVolume  | the percentage of this pair 24 hours volume versus total volume  |
+
 
 Example: 
 ```

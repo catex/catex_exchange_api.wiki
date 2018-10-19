@@ -1,10 +1,21 @@
+_This API is used for get all currencies listing for specific based currency. for example, if we want get all currencies listing based on BTC. We could use this API (base currency could be get by this api :https://github.com/catex/catex_exchange_api/wiki/Acquire-all-based-currency)_
+***
+
+
 Request description: Acquire all currencies for specific based currency
 
 Request type: GET
 
 Signature required: No
 
-Request Url: https://www.catex.io/api/token/baseCurrency?baseCurrency=BTC
+Parameter: 
+
+| Name  | Value | Mandatory |
+| ------------- | ------------- |------------- |
+| baseCurrency  | BTC or ETH or USDT or DOGE | Yes  |
+
+
+Request Url: https://www.catex.io/api/token/currency?baseCurrency=BTC
 
 Example: 
 ```

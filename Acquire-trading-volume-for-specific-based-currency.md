@@ -1,3 +1,6 @@
+_This API is used for get 24 hours total volume for a specific based currency. for example, if we want to get 24 hours total volume for BTC, We could use this API_
+***
+
 Request description: Acquire trading volume for specific based currency
 
 Request type: GET
@@ -5,6 +8,23 @@ Request type: GET
 Signature required: No
 
 Request Url: https://www.catex.io/api/volume?baseCurrency=BTC
+
+Parameter: 
+
+| Name  | Value (Example)  | Mandatory |
+| ------------- | ------------- |------------- |
+| baseCurrency  | BTC or ETH or USDT or DOGE | Yes  |
+
+Response type: JSON Object
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| volume24HoursByBaseCurrency  | 24 hour volume in form of base currency |
+| volume24HoursByUSD  | 24 hour volume in form of USD |
+| baseCurrency  | The total volume for this based currency |
+
 
 Example: 
 ```

@@ -1,10 +1,26 @@
+_This API is used for get 24 hours total volume for all based currencies. for example, if we want to get 24 hour total volume for all currencies, We could use this API_
+***
+
 Request description: Acquire trading volume for all based currencies
 
 Request type: GET
 
 Signature required: No
 
+Parameter: None
+
 Request Url: https://www.catex.io/api/volume
+
+Response type: JSON Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| volume24HoursByBaseCurrency  | 24 hour volume in form of base currency |
+| volume24HoursByUSD  | 24 hour volume in form of USD |
+| baseCurrency  | The total volume for this based currency |
+
 
 Example: 
 ```

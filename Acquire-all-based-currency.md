@@ -1,4 +1,4 @@
-This API is used for get all based currency of Catex, Currently There are four based currencies. They are **BTC, ETH, USDT, DOGE**.  All of other currency are based on these currency, for example LTC/**BTC**, LTC/**ETH**,  LTC/**USDT**
+_This API is used for get all based currency of Catex, Currently There are four based currencies. They are **BTC, ETH, USDT, DOGE**.  All of other currency are based on these currency, for example  LTC/**BTC**,    LTC/**ETH**,    LTC/**USDT**_
 ***
 
 

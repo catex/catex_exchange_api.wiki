@@ -10,7 +10,7 @@ Signature required: No
 
 Parameter: 
 
-| Name  | Value | Mandatory |
+| Name  | Value (Example)  | Mandatory |
 | ------------- | ------------- |------------- |
 | baseCurrency  | BTC or ETH or USDT or DOGE | Yes  |
 

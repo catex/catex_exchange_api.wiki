@@ -1,10 +1,37 @@
+_This API is used for get price and volume for all trading pairs. for example, if we want to get all pairs' price and 24 hours volume. We could use this API _
+***
+
 Request description: Acquire all trading pairs volume and price by list
 
 Request type: GET
 
 Signature required: No
 
+Parameter: 
+
+| Name  | Value (Example) | Mandatory | Descriptioin |
+| ------------- | ------------- |------------- |------------- |
+| baseCurrency  | BTC | No  | if this parameter is not existing, will return all trading paris' price and volume info|
+| page  | 1 | No  | default is 1 |
+| pageSize  | 20 | No  | default value is 10, max is 50 |
+
 Request Url: https://www.catex.io/api/token/list?baseCurrency=BTC&page=1&pageSize=10
+
+Response type: Json Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| volume24HoursByBaseCurrency  | 24 hour volume in form of base currency |
+| volume24HoursByUSD  | 24 hour volume in form of USD |
+| priceByUSD  | current price in form of USD |
+| priceByBaseCurrency  | current price in form of base currency |
+| currency  | current currency |
+| baseCurrency  | base currency |
+| pair  | current pair |
+| percentageInTotalVolume  | the percentage of this pair 24 hours volume versus total volume  |
+
 
 Example: 
 ```

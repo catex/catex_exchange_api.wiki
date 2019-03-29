@@ -45,21 +45,21 @@ GET https://www.catex.io/api/token/list
 {
 	"code": 0,
 	"data": [{
-		"volume24HoursByBaseCurrency": 0.01089140,
-		"volume24HoursByUSD": 43.97,
-		"priceByUSD": 0.06,
-		"priceByBaseCurrency": 0.00001489,
+		"volume24HoursByBaseCurrency": 0.01149204,
+		"volume24HoursByUSD": 46.58,
+		"priceByUSD": 0.05,
+		"priceByBaseCurrency": 0.00001467,
 		"currency": "MANA",
-		"volume24HoursByCurrency": 675.72334162,
+		"volume24HoursByCurrency": 716.66708973,
 		"feeType": "Percentage",
 		"baseCurrency": "BTC",
 		"pair": "MANA/BTC",
 		"percentageInTotalVolume": 0.01
 	}, {
-		"volume24HoursByBaseCurrency": 9.2E-7,
+		"volume24HoursByBaseCurrency": 0.00000092,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "CREDIT",
 		"volume24HoursByCurrency": 92.00000000,
 		"feeType": "Percentage",
@@ -68,8 +68,8 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00117975,
-		"volume24HoursByUSD": 4.76,
-		"priceByUSD": 167.19,
+		"volume24HoursByUSD": 4.78,
+		"priceByUSD": 167.84,
 		"priceByBaseCurrency": 0.04141000,
 		"currency": "BCH",
 		"volume24HoursByCurrency": 0.02836014,
@@ -81,7 +81,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00027766,
 		"volume24HoursByUSD": 1.12,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 5.1E-7,
+		"priceByBaseCurrency": 0.00000051,
 		"currency": "DOGE",
 		"volume24HoursByCurrency": 544.45098039,
 		"feeType": "Percentage",
@@ -90,7 +90,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00731797,
-		"volume24HoursByUSD": 29.54,
+		"volume24HoursByUSD": 29.66,
 		"priceByUSD": 0.02,
 		"priceByBaseCurrency": 0.00000575,
 		"currency": "TRX",
@@ -103,7 +103,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 2E-8,
+		"priceByBaseCurrency": 0.00000002,
 		"currency": "XTS",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -112,9 +112,9 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00079421,
-		"volume24HoursByUSD": 3.20,
+		"volume24HoursByUSD": 3.21,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 2.7E-7,
+		"priceByBaseCurrency": 0.00000027,
 		"currency": "HOT",
 		"volume24HoursByCurrency": 2832.50437546,
 		"feeType": "Percentage",
@@ -125,7 +125,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00009360,
 		"volume24HoursByUSD": 0.37,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 4.1E-7,
+		"priceByBaseCurrency": 0.00000041,
 		"currency": "HYDRO",
 		"volume24HoursByCurrency": 228.32647100,
 		"feeType": "Percentage",
@@ -136,7 +136,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 8E-8,
+		"priceByBaseCurrency": 0.00000008,
 		"currency": "UBEX",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -147,7 +147,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00000861,
 		"volume24HoursByUSD": 0.03,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "ECR",
 		"volume24HoursByCurrency": 862.00000000,
 		"feeType": "Percentage",
@@ -155,23 +155,23 @@ GET https://www.catex.io/api/token/list
 		"pair": "ECR/BTC",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 40.56582886,
-		"volume24HoursByUSD": 163781.85,
-		"priceByUSD": 138.48,
-		"priceByBaseCurrency": 0.03430000,
+		"volume24HoursByBaseCurrency": 40.56637960,
+		"volume24HoursByUSD": 164425.91,
+		"priceByUSD": 138.58,
+		"priceByBaseCurrency": 0.03419100,
 		"currency": "ETH",
-		"volume24HoursByCurrency": 1180.98861827,
+		"volume24HoursByCurrency": 1181.00465105,
 		"feeType": "TransactionMining",
 		"baseCurrency": "BTC",
 		"pair": "ETH/BTC",
-		"percentageInTotalVolume": 57.42
+		"percentageInTotalVolume": 56.79
 	}, {
-		"volume24HoursByBaseCurrency": 0.01129608,
-		"volume24HoursByUSD": 45.60,
-		"priceByUSD": 0.29,
-		"priceByBaseCurrency": 0.00007422,
+		"volume24HoursByBaseCurrency": 0.01305812,
+		"volume24HoursByUSD": 52.92,
+		"priceByUSD": 0.30,
+		"priceByBaseCurrency": 0.00007426,
 		"currency": "ZRX",
-		"volume24HoursByCurrency": 152.39525617,
+		"volume24HoursByCurrency": 176.12326359,
 		"feeType": "Percentage",
 		"baseCurrency": "BTC",
 		"pair": "ZRX/BTC",
@@ -180,7 +180,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00020570,
 		"volume24HoursByUSD": 0.83,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1.5E-7,
+		"priceByBaseCurrency": 0.00000015,
 		"currency": "NPXS",
 		"volume24HoursByCurrency": 1371.60199106,
 		"feeType": "Percentage",
@@ -189,7 +189,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00715234,
-		"volume24HoursByUSD": 28.87,
+		"volume24HoursByUSD": 28.99,
 		"priceByUSD": 1.80,
 		"priceByBaseCurrency": 0.00044649,
 		"currency": "OMG",
@@ -200,7 +200,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.01
 	}, {
 		"volume24HoursByBaseCurrency": 0.00927302,
-		"volume24HoursByUSD": 37.43,
+		"volume24HoursByUSD": 37.58,
 		"priceByUSD": 0.30,
 		"priceByBaseCurrency": 0.00007607,
 		"currency": "XRP",
@@ -211,7 +211,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.01
 	}, {
 		"volume24HoursByBaseCurrency": 0.01184325,
-		"volume24HoursByUSD": 47.81,
+		"volume24HoursByUSD": 48.00,
 		"priceByUSD": 0.26,
 		"priceByBaseCurrency": 0.00006482,
 		"currency": "BAT",
@@ -224,7 +224,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 3.6E-7,
+		"priceByBaseCurrency": 0.00000036,
 		"currency": "WRC",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -233,7 +233,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00203658,
-		"volume24HoursByUSD": 8.22,
+		"volume24HoursByUSD": 8.25,
 		"priceByUSD": 0.00,
 		"priceByBaseCurrency": 0.00000101,
 		"currency": "MMO",
@@ -243,19 +243,19 @@ GET https://www.catex.io/api/token/list
 		"pair": "MMO/BTC",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 0.59222524,
-		"volume24HoursByUSD": 2391.07,
+		"volume24HoursByBaseCurrency": 0.59024347,
+		"volume24HoursByUSD": 2392.40,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1.1E-7,
+		"priceByBaseCurrency": 0.00000011,
 		"currency": "CATT",
-		"volume24HoursByCurrency": 5612375.93015153,
+		"volume24HoursByCurrency": 5592558.23015153,
 		"feeType": "Percentage",
 		"baseCurrency": "BTC",
 		"pair": "CATT/BTC",
-		"percentageInTotalVolume": 0.83
+		"percentageInTotalVolume": 0.82
 	}, {
 		"volume24HoursByBaseCurrency": 0.00326702,
-		"volume24HoursByUSD": 13.19,
+		"volume24HoursByUSD": 13.24,
 		"priceByUSD": 0.00,
 		"priceByBaseCurrency": 0.00000215,
 		"currency": "IOST",
@@ -266,8 +266,8 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00336994,
-		"volume24HoursByUSD": 13.60,
-		"priceByUSD": 2.64,
+		"volume24HoursByUSD": 13.65,
+		"priceByUSD": 2.65,
 		"priceByBaseCurrency": 0.00065567,
 		"currency": "QTUM",
 		"volume24HoursByCurrency": 5.08786793,
@@ -277,9 +277,9 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00167992,
-		"volume24HoursByUSD": 6.78,
+		"volume24HoursByUSD": 6.80,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 9E-8,
+		"priceByBaseCurrency": 0.00000009,
 		"currency": "JADE",
 		"volume24HoursByCurrency": 18665.83662400,
 		"feeType": "Percentage",
@@ -288,7 +288,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.01913197,
-		"volume24HoursByUSD": 77.24,
+		"volume24HoursByUSD": 77.54,
 		"priceByUSD": 0.49,
 		"priceByBaseCurrency": 0.00012269,
 		"currency": "LINK",
@@ -312,7 +312,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 0E-8,
+		"priceByBaseCurrency": 0.00000000,
 		"currency": "SHMN",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -321,8 +321,8 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.00219483,
-		"volume24HoursByUSD": 8.86,
-		"priceByUSD": 95.92,
+		"volume24HoursByUSD": 8.89,
+		"priceByUSD": 96.30,
 		"priceByBaseCurrency": 0.02376000,
 		"currency": "DASH",
 		"volume24HoursByCurrency": 0.09237795,
@@ -332,7 +332,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.01729613,
-		"volume24HoursByUSD": 69.83,
+		"volume24HoursByUSD": 70.10,
 		"priceByUSD": 0.06,
 		"priceByBaseCurrency": 0.00001650,
 		"currency": "HET",
@@ -342,20 +342,20 @@ GET https://www.catex.io/api/token/list
 		"pair": "HET/BTC",
 		"percentageInTotalVolume": 0.02
 	}, {
-		"volume24HoursByBaseCurrency": 4.64842080,
-		"volume24HoursByUSD": 18767.69,
-		"priceByUSD": 60.40,
+		"volume24HoursByBaseCurrency": 4.64854100,
+		"volume24HoursByUSD": 18841.72,
+		"priceByUSD": 60.63,
 		"priceByBaseCurrency": 0.01496000,
 		"currency": "LTC",
-		"volume24HoursByCurrency": 307.27510663,
+		"volume24HoursByCurrency": 307.28314323,
 		"feeType": "TransactionMining",
 		"baseCurrency": "BTC",
 		"pair": "LTC/BTC",
-		"percentageInTotalVolume": 6.58
+		"percentageInTotalVolume": 6.50
 	}, {
 		"volume24HoursByBaseCurrency": 0.00462376,
-		"volume24HoursByUSD": 18.66,
-		"priceByUSD": 56.11,
+		"volume24HoursByUSD": 18.74,
+		"priceByUSD": 56.33,
 		"priceByBaseCurrency": 0.01389900,
 		"currency": "ZEC",
 		"volume24HoursByCurrency": 0.33238447,
@@ -364,31 +364,31 @@ GET https://www.catex.io/api/token/list
 		"pair": "ZEC/BTC",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 0.00817050,
-		"volume24HoursByUSD": 32.98,
-		"priceByUSD": 4.27,
+		"volume24HoursByBaseCurrency": 0.01015286,
+		"volume24HoursByUSD": 41.15,
+		"priceByUSD": 4.28,
 		"priceByBaseCurrency": 0.00105800,
 		"currency": "EOS",
-		"volume24HoursByCurrency": 7.74570407,
+		"volume24HoursByCurrency": 9.61939094,
 		"feeType": "Percentage",
 		"baseCurrency": "BTC",
 		"pair": "EOS/BTC",
 		"percentageInTotalVolume": 0.01
 	}, {
-		"volume24HoursByBaseCurrency": 17.59251204,
-		"volume24HoursByUSD": 71028.60,
+		"volume24HoursByBaseCurrency": 17.59268844,
+		"volume24HoursByUSD": 71307.66,
 		"priceByUSD": 4.73,
-		"priceByBaseCurrency": 0.00117200,
+		"priceByBaseCurrency": 0.00116700,
 		"currency": "ETC",
-		"volume24HoursByCurrency": 14926.55274055,
+		"volume24HoursByCurrency": 14926.70390603,
 		"feeType": "TransactionMining",
 		"baseCurrency": "BTC",
 		"pair": "ETC/BTC",
-		"percentageInTotalVolume": 24.90
+		"percentageInTotalVolume": 24.63
 	}, {
 		"volume24HoursByBaseCurrency": 0.00608777,
-		"volume24HoursByUSD": 24.57,
-		"priceByUSD": 64.40,
+		"volume24HoursByUSD": 24.67,
+		"priceByUSD": 64.66,
 		"priceByBaseCurrency": 0.01595300,
 		"currency": "BSV",
 		"volume24HoursByCurrency": 0.38141178,
@@ -397,19 +397,19 @@ GET https://www.catex.io/api/token/list
 		"pair": "BSV/BTC",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 0.01283696,
-		"volume24HoursByUSD": 51.82,
+		"volume24HoursByBaseCurrency": 0.01324650,
+		"volume24HoursByUSD": 53.69,
 		"priceByUSD": 0.01,
-		"priceByBaseCurrency": 0.00000475,
+		"priceByBaseCurrency": 0.00000476,
 		"currency": "ZIL",
-		"volume24HoursByCurrency": 2690.77567444,
+		"volume24HoursByCurrency": 2774.41025554,
 		"feeType": "Percentage",
 		"baseCurrency": "BTC",
 		"pair": "ZIL/BTC",
 		"percentageInTotalVolume": 0.01
 	}, {
 		"volume24HoursByBaseCurrency": 0.60449751,
-		"volume24HoursByUSD": 83.53,
+		"volume24HoursByUSD": 83.68,
 		"priceByUSD": 0.05,
 		"priceByBaseCurrency": 0.00043106,
 		"currency": "MANA",
@@ -419,12 +419,12 @@ GET https://www.catex.io/api/token/list
 		"pair": "MANA/ETH",
 		"percentageInTotalVolume": 0.02
 	}, {
-		"volume24HoursByBaseCurrency": 0.37393934,
-		"volume24HoursByUSD": 51.67,
+		"volume24HoursByBaseCurrency": 0.37946934,
+		"volume24HoursByUSD": 52.53,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 9E-8,
+		"priceByBaseCurrency": 0.00000010,
 		"currency": "CREDIT",
-		"volume24HoursByCurrency": 5259286.68787130,
+		"volume24HoursByCurrency": 5314586.68787130,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "CREDIT/ETH",
@@ -433,7 +433,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00000113,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 2.2E-7,
+		"priceByBaseCurrency": 0.00000022,
 		"currency": "SWL",
 		"volume24HoursByCurrency": 5.22357962,
 		"feeType": "Percentage",
@@ -441,19 +441,19 @@ GET https://www.catex.io/api/token/list
 		"pair": "SWL/ETH",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 2E-8,
+		"volume24HoursByBaseCurrency": 0.00000002,
 		"volume24HoursByUSD": 0.00,
-		"priceByUSD": 167.76,
+		"priceByUSD": 168.05,
 		"priceByBaseCurrency": 1.21400000,
 		"currency": "BCH",
-		"volume24HoursByCurrency": 2E-8,
+		"volume24HoursByCurrency": 0.00000002,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "BCH/ETH",
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.50961343,
-		"volume24HoursByUSD": 70.42,
+		"volume24HoursByUSD": 70.54,
 		"priceByUSD": 0.02,
 		"priceByBaseCurrency": 0.00017046,
 		"currency": "TRX",
@@ -466,7 +466,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 9.0E-7,
+		"priceByBaseCurrency": 0.00000090,
 		"currency": "XTS",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -488,7 +488,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 6.2E-7,
+		"priceByBaseCurrency": 0.00000062,
 		"currency": "ECR",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -496,12 +496,12 @@ GET https://www.catex.io/api/token/list
 		"pair": "ECR/ETH",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 0.42678810,
-		"volume24HoursByUSD": 58.97,
-		"priceByUSD": 0.29,
-		"priceByBaseCurrency": 0.00216700,
+		"volume24HoursByBaseCurrency": 0.48652968,
+		"volume24HoursByUSD": 67.35,
+		"priceByUSD": 0.30,
+		"priceByBaseCurrency": 0.00217000,
 		"currency": "ZRX",
-		"volume24HoursByCurrency": 196.56485100,
+		"volume24HoursByCurrency": 224.09553511,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "ZRX/ETH",
@@ -519,7 +519,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.29962799,
-		"volume24HoursByUSD": 41.40,
+		"volume24HoursByUSD": 41.47,
 		"priceByUSD": 1.79,
 		"priceByBaseCurrency": 0.01300000,
 		"currency": "OMG",
@@ -530,9 +530,9 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.01
 	}, {
 		"volume24HoursByBaseCurrency": 0.07035376,
-		"volume24HoursByUSD": 9.72,
+		"volume24HoursByUSD": 9.73,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "STS",
 		"volume24HoursByCurrency": 3533258.62673951,
 		"feeType": "Percentage",
@@ -541,7 +541,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.45325492,
-		"volume24HoursByUSD": 62.63,
+		"volume24HoursByUSD": 62.74,
 		"priceByUSD": 0.30,
 		"priceByBaseCurrency": 0.00220200,
 		"currency": "XRP",
@@ -552,7 +552,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.02
 	}, {
 		"volume24HoursByBaseCurrency": 0.34740917,
-		"volume24HoursByUSD": 48.00,
+		"volume24HoursByUSD": 48.09,
 		"priceByUSD": 0.26,
 		"priceByBaseCurrency": 0.00188700,
 		"currency": "BAT",
@@ -565,7 +565,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 0E-8,
+		"priceByBaseCurrency": 0.00000000,
 		"currency": "MMO",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -576,7 +576,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "PBK",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -585,7 +585,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.07327549,
-		"volume24HoursByUSD": 10.12,
+		"volume24HoursByUSD": 10.14,
 		"priceByUSD": 0.00,
 		"priceByBaseCurrency": 0.00006362,
 		"currency": "IOST",
@@ -595,9 +595,9 @@ GET https://www.catex.io/api/token/list
 		"pair": "IOST/ETH",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 5.1E-7,
+		"volume24HoursByBaseCurrency": 0.00000051,
 		"volume24HoursByUSD": 0.00,
-		"priceByUSD": 2.61,
+		"priceByUSD": 2.62,
 		"priceByBaseCurrency": 0.01895000,
 		"currency": "QTUM",
 		"volume24HoursByCurrency": 0.00002727,
@@ -606,12 +606,12 @@ GET https://www.catex.io/api/token/list
 		"pair": "QTUM/ETH",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 0.39305610,
-		"volume24HoursByUSD": 54.31,
+		"volume24HoursByBaseCurrency": 0.40364966,
+		"volume24HoursByUSD": 55.87,
 		"priceByUSD": 0.49,
-		"priceByBaseCurrency": 0.00357100,
+		"priceByBaseCurrency": 0.00358500,
 		"currency": "LINK",
-		"volume24HoursByCurrency": 109.96941284,
+		"volume24HoursByCurrency": 112.92438153,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "LINK/ETH",
@@ -620,7 +620,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1.7E-7,
+		"priceByBaseCurrency": 0.00000017,
 		"currency": "ETD",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -631,7 +631,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 0E-8,
+		"priceByBaseCurrency": 0.00000000,
 		"currency": "PTX",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -642,7 +642,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 0E-8,
+		"priceByBaseCurrency": 0.00000000,
 		"currency": "SHMN",
 		"volume24HoursByCurrency": 0,
 		"feeType": "Percentage",
@@ -652,7 +652,7 @@ GET https://www.catex.io/api/token/list
 	}, {
 		"volume24HoursByBaseCurrency": 0,
 		"volume24HoursByUSD": 0.00,
-		"priceByUSD": 92.51,
+		"priceByUSD": 92.68,
 		"priceByBaseCurrency": 0.66950000,
 		"currency": "DASH",
 		"volume24HoursByCurrency": 0,
@@ -664,7 +664,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00101740,
 		"volume24HoursByUSD": 0.14,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "REV",
 		"volume24HoursByCurrency": 101741.32000000,
 		"feeType": "Percentage",
@@ -673,7 +673,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.78855254,
-		"volume24HoursByUSD": 108.96,
+		"volume24HoursByUSD": 109.16,
 		"priceByUSD": 0.06,
 		"priceByBaseCurrency": 0.00048700,
 		"currency": "HET",
@@ -686,7 +686,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00048336,
 		"volume24HoursByUSD": 0.06,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "GFN",
 		"volume24HoursByCurrency": 48336.00000000,
 		"feeType": "Percentage",
@@ -697,7 +697,7 @@ GET https://www.catex.io/api/token/list
 		"volume24HoursByBaseCurrency": 0.00030683,
 		"volume24HoursByUSD": 0.04,
 		"priceByUSD": 0.00,
-		"priceByBaseCurrency": 1E-8,
+		"priceByBaseCurrency": 0.00000001,
 		"currency": "DIGS",
 		"volume24HoursByCurrency": 15382.28965086,
 		"feeType": "Percentage",
@@ -706,8 +706,8 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.20936102,
-		"volume24HoursByUSD": 28.93,
-		"priceByUSD": 60.81,
+		"volume24HoursByUSD": 28.98,
+		"priceByUSD": 60.92,
 		"priceByBaseCurrency": 0.44010000,
 		"currency": "LTC",
 		"volume24HoursByCurrency": 0.47527010,
@@ -716,31 +716,31 @@ GET https://www.catex.io/api/token/list
 		"pair": "LTC/ETH",
 		"percentageInTotalVolume": 0.01
 	}, {
-		"volume24HoursByBaseCurrency": 0.39199513,
-		"volume24HoursByUSD": 54.16,
-		"priceByUSD": 56.23,
-		"priceByBaseCurrency": 0.40696000,
+		"volume24HoursByBaseCurrency": 0.43427147,
+		"volume24HoursByUSD": 60.11,
+		"priceByUSD": 56.09,
+		"priceByBaseCurrency": 0.40523400,
 		"currency": "ZEC",
-		"volume24HoursByCurrency": 0.96529703,
+		"volume24HoursByCurrency": 1.06962278,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "ZEC/ETH",
-		"percentageInTotalVolume": 0.01
+		"percentageInTotalVolume": 0.02
 	}, {
-		"volume24HoursByBaseCurrency": 1.22283954,
-		"volume24HoursByUSD": 168.98,
-		"priceByUSD": 4.42,
+		"volume24HoursByBaseCurrency": 1.16568348,
+		"volume24HoursByUSD": 161.37,
+		"priceByUSD": 4.43,
 		"priceByBaseCurrency": 0.03201000,
 		"currency": "EOS",
-		"volume24HoursByCurrency": 39.21021403,
+		"volume24HoursByCurrency": 37.34029114,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "EOS/ETH",
 		"percentageInTotalVolume": 0.05
 	}, {
 		"volume24HoursByBaseCurrency": 0.02908267,
-		"volume24HoursByUSD": 4.01,
-		"priceByUSD": 4.70,
+		"volume24HoursByUSD": 4.02,
+		"priceByUSD": 4.71,
 		"priceByBaseCurrency": 0.03407000,
 		"currency": "ETC",
 		"volume24HoursByCurrency": 0.84425405,
@@ -750,18 +750,18 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 0.41704555,
-		"volume24HoursByUSD": 57.63,
-		"priceByUSD": 64.23,
+		"volume24HoursByUSD": 57.73,
+		"priceByUSD": 64.35,
 		"priceByBaseCurrency": 0.46484800,
 		"currency": "BSV",
 		"volume24HoursByCurrency": 0.89700252,
 		"feeType": "Percentage",
 		"baseCurrency": "ETH",
 		"pair": "BSV/ETH",
-		"percentageInTotalVolume": 0.02
+		"percentageInTotalVolume": 0.01
 	}, {
 		"volume24HoursByBaseCurrency": 0.26686819,
-		"volume24HoursByUSD": 36.87,
+		"volume24HoursByUSD": 36.94,
 		"priceByUSD": 0.01,
 		"priceByBaseCurrency": 0.00014194,
 		"currency": "ZIL",
@@ -771,20 +771,20 @@ GET https://www.catex.io/api/token/list
 		"pair": "ZIL/ETH",
 		"percentageInTotalVolume": 0.01
 	}, {
-		"volume24HoursByBaseCurrency": 30782.07719915,
-		"volume24HoursByUSD": 30777.05,
-		"priceByUSD": 4034.19,
-		"priceByBaseCurrency": 4034.85000000,
+		"volume24HoursByBaseCurrency": 30782.10462153,
+		"volume24HoursByUSD": 30802.08,
+		"priceByUSD": 4047.22,
+		"priceByBaseCurrency": 4044.60000000,
 		"currency": "BTC",
-		"volume24HoursByCurrency": 7.63912913,
+		"volume24HoursByCurrency": 7.63913591,
 		"feeType": "TransactionMining",
 		"baseCurrency": "USDT",
 		"pair": "BTC/USDT",
-		"percentageInTotalVolume": 10.79
+		"percentageInTotalVolume": 10.63
 	}, {
 		"volume24HoursByBaseCurrency": 0.00033549,
 		"volume24HoursByUSD": 0.00,
-		"priceByUSD": 96.11,
+		"priceByUSD": 96.19,
 		"priceByBaseCurrency": 96.13000000,
 		"currency": "DASH",
 		"volume24HoursByCurrency": 0.00000349,
@@ -794,8 +794,8 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 4.14970048,
-		"volume24HoursByUSD": 4.14,
-		"priceByUSD": 2.68,
+		"volume24HoursByUSD": 4.15,
+		"priceByUSD": 2.69,
 		"priceByBaseCurrency": 2.69000000,
 		"currency": "QTUM",
 		"volume24HoursByCurrency": 1.61764319,
@@ -805,7 +805,7 @@ GET https://www.catex.io/api/token/list
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 16.88746160,
-		"volume24HoursByUSD": 16.88,
+		"volume24HoursByUSD": 16.89,
 		"priceByUSD": 0.30,
 		"priceByBaseCurrency": 0.30577200,
 		"currency": "XRP",
@@ -817,7 +817,7 @@ GET https://www.catex.io/api/token/list
 	}, {
 		"volume24HoursByBaseCurrency": 0.00029675,
 		"volume24HoursByUSD": 0.00,
-		"priceByUSD": 166.61,
+		"priceByUSD": 166.74,
 		"priceByBaseCurrency": 166.64000000,
 		"currency": "BCH",
 		"volume24HoursByCurrency": 0.00000178,
@@ -826,20 +826,20 @@ GET https://www.catex.io/api/token/list
 		"pair": "BCH/USDT",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 1.12238277,
-		"volume24HoursByUSD": 1.12,
-		"priceByUSD": 60.30,
-		"priceByBaseCurrency": 60.31000000,
+		"volume24HoursByBaseCurrency": 0.91943278,
+		"volume24HoursByUSD": 0.92,
+		"priceByUSD": 60.89,
+		"priceByBaseCurrency": 60.86000000,
 		"currency": "LTC",
-		"volume24HoursByCurrency": 0.01850446,
+		"volume24HoursByCurrency": 0.01518560,
 		"feeType": "TransactionMining",
 		"baseCurrency": "USDT",
 		"pair": "LTC/USDT",
 		"percentageInTotalVolume": 0.00
 	}, {
 		"volume24HoursByBaseCurrency": 27.93167395,
-		"volume24HoursByUSD": 27.92,
-		"priceByUSD": 55.98,
+		"volume24HoursByUSD": 27.94,
+		"priceByUSD": 56.02,
 		"priceByBaseCurrency": 55.99130200,
 		"currency": "ZEC",
 		"volume24HoursByCurrency": 0.49828532,
@@ -848,12 +848,12 @@ GET https://www.catex.io/api/token/list
 		"pair": "ZEC/USDT",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 48.53215151,
-		"volume24HoursByUSD": 48.52,
+		"volume24HoursByBaseCurrency": 41.33689339,
+		"volume24HoursByUSD": 41.36,
 		"priceByUSD": 0.02,
 		"priceByBaseCurrency": 0.02346200,
 		"currency": "TRX",
-		"volume24HoursByCurrency": 2105.11886522,
+		"volume24HoursByCurrency": 1791.23497597,
 		"feeType": "Percentage",
 		"baseCurrency": "USDT",
 		"pair": "TRX/USDT",
@@ -861,7 +861,7 @@ GET https://www.catex.io/api/token/list
 	}, {
 		"volume24HoursByBaseCurrency": 0.24357194,
 		"volume24HoursByUSD": 0.24,
-		"priceByUSD": 4.69,
+		"priceByUSD": 4.70,
 		"priceByBaseCurrency": 4.69900000,
 		"currency": "ETC",
 		"volume24HoursByCurrency": 0.05182578,
@@ -870,34 +870,34 @@ GET https://www.catex.io/api/token/list
 		"pair": "ETC/USDT",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 55.27899608,
-		"volume24HoursByUSD": 55.26,
-		"priceByUSD": 4.22,
+		"volume24HoursByBaseCurrency": 52.02136763,
+		"volume24HoursByUSD": 52.05,
+		"priceByUSD": 4.23,
 		"priceByBaseCurrency": 4.22794500,
 		"currency": "EOS",
-		"volume24HoursByCurrency": 13.05733351,
+		"volume24HoursByCurrency": 12.28552154,
 		"feeType": "Percentage",
 		"baseCurrency": "USDT",
 		"pair": "EOS/USDT",
 		"percentageInTotalVolume": 0.01
 	}, {
-		"volume24HoursByBaseCurrency": 0.88821142,
-		"volume24HoursByUSD": 0.88,
-		"priceByUSD": 137.60,
+		"volume24HoursByBaseCurrency": 0.75542829,
+		"volume24HoursByUSD": 0.75,
+		"priceByUSD": 137.71,
 		"priceByBaseCurrency": 137.63000000,
 		"currency": "ETH",
-		"volume24HoursByCurrency": 0.00643718,
+		"volume24HoursByCurrency": 0.00547714,
 		"feeType": "TransactionMining",
 		"baseCurrency": "USDT",
 		"pair": "ETH/USDT",
 		"percentageInTotalVolume": 0.00
 	}, {
-		"volume24HoursByBaseCurrency": 45.76586141,
-		"volume24HoursByUSD": 45.75,
-		"priceByUSD": 63.94,
+		"volume24HoursByBaseCurrency": 44.07169525,
+		"volume24HoursByUSD": 44.10,
+		"priceByUSD": 63.99,
 		"priceByBaseCurrency": 63.95487700,
 		"currency": "BSV",
-		"volume24HoursByCurrency": 0.71329136,
+		"volume24HoursByCurrency": 0.68705261,
 		"feeType": "Percentage",
 		"baseCurrency": "USDT",
 		"pair": "BSV/USDT",
@@ -990,6 +990,5 @@ GET https://www.catex.io/api/token/list
 		"baseCurrency": "DOGE",
 		"pair": "ADP/DOGE",
 		"percentageInTotalVolume": 0.00
-	}],
-	"message": null
+	}]
 }

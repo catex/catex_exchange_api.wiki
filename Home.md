@@ -13,4 +13,6 @@ Currently only market API are available. The account API and trading API will be
 * [Acquire trading volume for specific based currency](https://github.com/catex/catex_exchange_api/wiki/Acquire-trading-volume-for-specific-based-currency)
 * [Acquire trading volume for all based currencies](https://github.com/catex/catex_exchange_api/wiki/Acquire-trading-volume-for-all-based-currencies)
 * [Acquire CATT total and circulating supply](https://github.com/catex/catex_exchange_api/wiki/Acquire-CATT-total-and-circulating-supply)
+* [Acquire trading pairs' order book](https://github.com/catex/catex_exchange_api/wiki/Acquire-trading-pairs'-order-book)
+* [Acquire a specific trading pair's trading history](https://github.com/catex/catex_exchange_api/wiki/Acquire-a-specific-trading-pair's-trading-history)
 

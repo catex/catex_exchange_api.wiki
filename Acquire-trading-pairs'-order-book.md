@@ -16,7 +16,7 @@ Parameter:
 
 Request Url: https://www.catex.io/api/order
 
-Or Request Url with parameters: https://www.catex.io/api/order?pair=ETH/BTC&limit=50
+Or Request Url with parameters: https://www.catex.io/api/order?market=ETH/BTC&limit=50
 
 Response type: JSON Array
 

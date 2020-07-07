@@ -148,50 +148,44 @@ Response Description:
 
 | Field  | Description |
 | ------------- | ------------- |
-| base_id  | The coinmarketcap cryptoasset_id |
+| base_id  | The base pair Unified Cryptoasset ID |
 | quote_id  | The quote pair Unified Cryptoasset ID. |
-| last_price  | The asset can deposit or not |
-| base_volume  | The asset maker fee |
-| quote_volume  | The asset taker fee |
-| isFrozen  | The asset min withdraw limitation |
+| last_price  | Last transacted price of base currency based on given quote currency |
+| base_volume  | 24-hour trading volume denoted in BASE currency |
+| quote_volume  | 24 hour trading volume denoted in QUOTE currency |
+| isFrozen  | Indicates if the market is currently enabled (0) or disabled (1). |
 
 
 Example: 
 ```
 # Request
-GET https://www.catex.io/api/cmc/assets
+GET https://www.catex.io/api/cmc/ticker
 
 # Response
 {
-    "BTC":{
-        "max_withdraw":"2.00000000",
-        "maker_fee":0.001,
-        "name":"Bitcoin",
-        "taker_fee":0.001,
-        "can_withdraw":"true",
-        "can_deposit":"true",
-        "unified_cryptoasset_id":1,
-        "min_withdraw":"0.00100000"
+    "BTC_USDT":{
+        "base_id":1,
+        "quote_volume":4479485.43027316,
+        "quote_id":825,
+        "base_volume":482.57292761,
+        "isFrozen":"0",
+        "last_price":9251.72
     },
-    "ETH":{
-        "max_withdraw":"20.00000000",
-        "maker_fee":0.001,
-        "name":"Ethereum",
-        "taker_fee":0.001,
-        "can_withdraw":"true",
-        "can_deposit":"true",
-        "unified_cryptoasset_id":1027,
-        "min_withdraw":"0.02000000"
+    "ETH_USDT":{
+        "base_id":1027,
+        "quote_volume":1468093.10939447,
+        "quote_id":825,
+        "base_volume":6161.29712107,
+        "isFrozen":"0",
+        "last_price":237.17
     },
-    "XRP":{
-        "max_withdraw":"5000000.00000000",
-        "maker_fee":0.001,
-        "name":"Ripple",
-        "taker_fee":0.001,
-        "can_withdraw":"true",
-        "can_deposit":"true",
-        "unified_cryptoasset_id":52,
-        "min_withdraw":"5.00000000"
+    "XRP_BTC":{
+        "base_id":52,
+        "quote_volume":21.72052701,
+        "quote_id":1,
+        "base_volume":1081534.96681199,
+        "isFrozen":"0",
+        "last_price":0.00001998
     }
 }
 ```

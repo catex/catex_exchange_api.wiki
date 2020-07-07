@@ -190,7 +190,7 @@ GET https://www.catex.io/api/cmc/ticker
 }
 ```
 
-## 4. OrderBook info
+## 4. OrderBook info API
 
 Request description: The order book endpoint is to provide a complete level 2 order book (arranged by best asks/bids) with full depth returned for a given market pair.
 
@@ -281,7 +281,7 @@ GET https://www.catex.io/api/cmc/orderbook/market_pair?market_pair=BTC_USDT
 }
 ```
 
-## 5. Trades info
+## 5. Trades info API
 
 Request description: The trades endpoint is to return data on all recently completed trades for a given market pair.
 

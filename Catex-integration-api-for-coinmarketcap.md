@@ -2,7 +2,7 @@ This API is used for Catex integration api for coinmarketcap
 ***
 ## 1. Market Summary API
 
-Request description: Acquire all trading pairs volume and price by list
+Request description: The summary endpoint is to provide an overview of market data for all tickers and all market pairs on the exchange.
 
 Request type: GET
 
@@ -64,7 +64,7 @@ GET https://www.catex.io/api/cmc/summary
 
 ## 2. Assets API
 
-Request description: Acquire all assets info which include asset max withdrawal, min withdrawal, and taker and maker fee
+Request description: The assets endpoint is to provide a detailed summary for each currency available on the exchange.
 
 Request type: GET
 
@@ -132,7 +132,7 @@ GET https://www.catex.io/api/cmc/assets
 
 ## 3. Ticker info API
 
-Request description: Acquire all markets last price and volume info
+Request description: The ticker endpoint is to provide a 24-hour pricing and volume summary for each market pair available on the exchange.
 
 Request type: GET
 
@@ -187,5 +187,97 @@ GET https://www.catex.io/api/cmc/ticker
         "isFrozen":"0",
         "last_price":0.00001998
     }
+}
+```
+
+## 4. OrderBook info
+
+Request description: The order book endpoint is to provide a complete level 2 order book (arranged by best asks/bids) with full depth returned for a given market pair.
+
+Request type: GET
+
+Signature required: No
+
+Parameter: 
+| Field  | Description |
+| ------------- | ------------- |
+| market_pair | A pair such as “BTC_USDT” |
+| depth |  Orders depth quantity: [10,20,50,100] Not defined or 0 = full order book, Depth = 100 means 50 for each bid/ask side. |
+| level |  Level 1 – Only the best bid and ask.  Level 3 – Complete order book, no aggregation, Default value is 3 |
+
+Request Url: https://www.catex.io/api/cmc/orderbook/market_pair?market_pair=BTC_USDT
+
+Response type: JSON Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| timestamp| Unix timestamp in milliseconds for when the last updated time occurred. |
+| bids  | An array containing 2 elements. The offer price and quantity for each bid order. |
+| asks| An array containing 2 elements. The ask price and quantity for each ask order. |
+
+
+Example: 
+```
+# Request
+GET https://www.catex.io/api/cmc/orderbook/market_pair?market_pair=BTC_USDT
+
+# Response
+{
+     "asks":[
+        [
+            "0.01092278",
+            "9259.69000000"
+        ],
+        [
+            "0.07488626",
+            "9262.52000000"
+        ],
+        [
+            "0.051972",
+            "9262.93"
+        ],
+        [
+            "0.022385",
+            "9264.14"
+        ],
+        [
+            "0.032189",
+            "9266.11"
+        ],
+        [
+            "0.028980",
+            "9266.21"
+        ]
+    ],
+    "bids":[
+        [
+            "0.02178700",
+            "9257.24000000"
+        ],
+        [
+            "0.03000000",
+            "9255.38000000"
+        ],
+        [
+            "0.01847100",
+            "9253.83000000"
+        ],
+        [
+            "0.039000",
+            "9252.78"
+        ],
+        [
+            "0.048000",
+            "9251.30"
+        ],
+        [
+            "0.0081825",
+            "9250.94"
+        ]
+    ],
+   
+    "timestamp":1594130567079
 }
 ```

@@ -129,3 +129,69 @@ GET https://www.catex.io/api/cmc/assets
     }
 }
 ```
+
+## 3. Ticker info API
+
+Request description: Acquire all markets last price and volume info
+
+Request type: GET
+
+Signature required: No
+
+Parameter: No
+
+Request Url: https://www.catex.io/api/cmc/ticker
+
+Response type: JSON Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| base_id  | The coinmarketcap cryptoasset_id |
+| quote_id  | The quote pair Unified Cryptoasset ID. |
+| last_price  | The asset can deposit or not |
+| base_volume  | The asset maker fee |
+| quote_volume  | The asset taker fee |
+| isFrozen  | The asset min withdraw limitation |
+
+
+Example: 
+```
+# Request
+GET https://www.catex.io/api/cmc/assets
+
+# Response
+{
+    "BTC":{
+        "max_withdraw":"2.00000000",
+        "maker_fee":0.001,
+        "name":"Bitcoin",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":1,
+        "min_withdraw":"0.00100000"
+    },
+    "ETH":{
+        "max_withdraw":"20.00000000",
+        "maker_fee":0.001,
+        "name":"Ethereum",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":1027,
+        "min_withdraw":"0.02000000"
+    },
+    "XRP":{
+        "max_withdraw":"5000000.00000000",
+        "maker_fee":0.001,
+        "name":"Ripple",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":52,
+        "min_withdraw":"5.00000000"
+    }
+}
+```

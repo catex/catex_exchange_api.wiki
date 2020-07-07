@@ -1,6 +1,6 @@
-_This API is used for Catex integration api for coinmarketcap _
+This API is used for Catex integration api for coinmarketcap 
 ***
-1. Summary API
+## 1. Market Summary API
 
 Request description: Acquire all trading pairs volume and price by list
 
@@ -60,3 +60,72 @@ GET https://www.catex.io/api/cmc/summary
         "baseVolume24h":1455552.94622819
     }
 ]
+```
+
+## 2. Assets API
+
+Request description: Acquire all assets info which include asset max withdrawal, min withdrawal, and taker and maker fee
+
+Request type: GET
+
+Signature required: No
+
+Parameter: No
+
+Request Url: https://www.catex.io/api/cmc/assets
+
+Response type: JSON Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| name  | The asset name |
+| unified_cryptoasset_id  | The coinmarketcap cryptoasset_id |
+| can_withdraw  | The asset can withdraw or not |
+| can_deposit  | The asset can deposit or not |
+| maker_fee  | The asset maker fee |
+| taker_fee  | The asset taker fee |
+| min_withdraw  | The asset min withdraw limitation |
+| max_withdraw  | The asset max withdraw limitation |
+
+
+Example: 
+```
+# Request
+GET https://www.catex.io/api/cmc/assets
+
+# Response
+{
+    "BTC":{
+        "max_withdraw":"2.00000000",
+        "maker_fee":0.001,
+        "name":"Bitcoin",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":1,
+        "min_withdraw":"0.00100000"
+    },
+    "ETH":{
+        "max_withdraw":"20.00000000",
+        "maker_fee":0.001,
+        "name":"Ethereum",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":1027,
+        "min_withdraw":"0.02000000"
+    },
+    "XRP":{
+        "max_withdraw":"5000000.00000000",
+        "maker_fee":0.001,
+        "name":"Ripple",
+        "taker_fee":0.001,
+        "can_withdraw":"true",
+        "can_deposit":"true",
+        "unified_cryptoasset_id":52,
+        "min_withdraw":"5.00000000"
+    }
+}
+```

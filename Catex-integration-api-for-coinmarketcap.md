@@ -18,15 +18,15 @@ Response Description:
 
 | Field  | Description |
 | ------------- | ------------- |
-| tradingPairs  | The trading pair, such as BTC_USDT |
-| LastPrice  | The current price of the pair |
-| highestPrice24h  | The highest price in 24 hours |
-| lowestPrice24h  | The lowest price in 24 hours |
-| highestBid  | The current highest bid price |
-| lowestAsk  | The current lowest bid price |
-| priceChangePercent24h  | The price 24 hours change, for example, if this field value is 3.2, it means the change is 3.2% |
-| quoteVolume24h  | Let's say if the pair is BTC_USDT, this filed means BTC volume |
-| baseVolume24h  | Let's say if the pair is BTC_USDT, this filed means USDT volume|
+| tradingPairs  | Identifier of a ticker with delimiter to separate base/quote, eg. BTC_USDT (Price of BTC is quoted in USDT) |
+| LastPrice  | Last transacted price of base currency based on given quote currency |
+| highestPrice24h  | Highest price of base currency based on given quote currency in the last 24-hrs |
+| lowestPrice24h  | Lowest price of base currency based on given quote currency in the last 24-hrs |
+| highestBid  | Highest bid price of base currency based on given quote currency |
+| lowestAsk  | Lowest Ask price of base currency based on given quote currency |
+| priceChangePercent24h  | 24-hr % price change of market pair, for example, if this field value is 3.2, it means the change is 3.2% |
+| quoteVolume24h  | 24-hr volume of market pair denoted in QUOTE currency, Let's say if the pair is BTC_USDT, this filed means USDT volume |
+| baseVolume24h  | 24-hr volume of market pair denoted in BASE currency, Let's say if the pair is BTC_USDT, this filed means BTC volume|
 
 
 
@@ -45,8 +45,8 @@ GET https://www.catex.io/api/cmc/summary
         "priceChangePercent24h":0.55,
         "lowestPrice24h":9183.53,
         "tradingPairs":"BTC_USDT",
-        "quoteVolume24h":477.52566645,
-        "baseVolume24h":4430372.58728608
+        "quoteVolume24h":4430372.58728608,
+        "baseVolume24h":477.52566645
     },
     {
         "highestBid":236.34,
@@ -56,8 +56,8 @@ GET https://www.catex.io/api/cmc/summary
         "priceChangePercent24h":1.28,
         "lowestPrice24h":233,
         "tradingPairs":"ETH_USDT",
-        "quoteVolume24h":6116.31383643,
-        "baseVolume24h":1455552.94622819
+        "quoteVolume24h":1455552.94622819,
+        "baseVolume24h":6116.31383643
     }
 ]
 ```

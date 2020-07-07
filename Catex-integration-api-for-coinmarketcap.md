@@ -308,9 +308,7 @@ Response Description:
 | base_volume | Transaction amount in BASE currency.|
 | quote_volume  | Transaction amount in QUOTE currency. |
 | timestamp | Unix timestamp in milliseconds for when the transaction occurred. |
-| type| Used to determine whether or not the transaction originated as a buy or sell.
-  Buy – Identifies an ask was removed from the order book.
-  Sell – Identifies a bid was removed from the order book. |
+| type| Used to determine whether or not the transaction originated as a buy or sell. buy – Identifies an ask was removed from the order book. sell – Identifies a bid was removed from the order book. |
 
 Example: 
 ```

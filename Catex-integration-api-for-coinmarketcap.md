@@ -281,3 +281,243 @@ GET https://www.catex.io/api/cmc/orderbook/market_pair?market_pair=BTC_USDT
     "timestamp":1594130567079
 }
 ```
+
+## 5. Trades info
+
+Request description: The trades endpoint is to return data on all recently completed trades for a given market pair.
+
+Request type: GET
+
+Signature required: No
+
+Parameter: 
+| Field  | Description |
+| ------------- | ------------- |
+| market_pair | A pair such as “BTC_USDT” |
+
+Request Url: https://www.catex.io/api/cmc/trades/market_pair?market_pair=BTC_USDT
+
+Response type: JSON Array
+
+Response Description:
+
+| Field  | Description |
+| ------------- | ------------- |
+| trade_id | A unique ID associated with the trade for the currency pair transaction |
+| price | Last transacted price of base currency based on given quote currency |
+| base_volume | Transaction amount in BASE currency.|
+| quote_volume  | Transaction amount in QUOTE currency. |
+| timestamp | Unix timestamp in milliseconds for when the transaction occurred. |
+| type| Used to determine whether or not the transaction originated as a buy or sell.
+  Buy – Identifies an ask was removed from the order book.
+  Sell – Identifies a bid was removed from the order book. |
+
+Example: 
+```
+# Request
+GET  https://www.catex.io/api/cmc/trades/market_pair?market_pair=BTC_USDT
+
+# Response
+[
+    {
+        "price":9259.81,
+        "quote_volume":269.40139341,
+        "base_volume":0.02909362,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299edf4b04a5",
+        "timestamp":1594131144523
+    },
+    {
+        "price":9260,
+        "quote_volume":256.9879648,
+        "base_volume":0.02775248,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299edd97049d",
+        "timestamp":1594131144087
+    },
+    {
+        "price":9260.148,
+        "quote_volume":5754.2559672,
+        "base_volume":0.6214,
+        "type":"buy",
+        "tradeID":"2c9f9f677323f5770173299edd235e1e",
+        "timestamp":1594131143970
+    },
+    {
+        "price":9260,
+        "quote_volume":501.411869,
+        "base_volume":0.05414815,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299e84420474",
+        "timestamp":1594131121218
+    },
+    {
+        "price":9260.12,
+        "quote_volume":185.2024,
+        "base_volume":0.02,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299e83620471",
+        "timestamp":1594131120994
+    },
+    {
+        "price":9260.5,
+        "quote_volume":63.45155692,
+        "base_volume":0.00685185,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299e8231046d",
+        "timestamp":1594131120688
+    },
+    {
+        "price":9260.944,
+        "quote_volume":1135.3917344,
+        "base_volume":0.1226,
+        "type":"sell",
+        "tradeID":"2c9f9f677323f5770173299e80f25901",
+        "timestamp":1594131120368
+    },
+    {
+        "price":9260.3,
+        "quote_volume":38.41311344,
+        "base_volume":0.00414815,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299d79e203ac",
+        "timestamp":1594131053026
+    },
+    {
+        "price":9260.3,
+        "quote_volume":265.40399472,
+        "base_volume":0.02866041,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299c8e20034d",
+        "timestamp":1594130992672
+    },
+    {
+        "price":9260.3,
+        "quote_volume":38.41311344,
+        "base_volume":0.00414815,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299c8ceb0348",
+        "timestamp":1594130992363
+    },
+    {
+        "price":9260.228,
+        "quote_volume":4372.6796616,
+        "base_volume":0.4722,
+        "type":"buy",
+        "tradeID":"2c9f9f677323f5770173299c8c4a4c88",
+        "timestamp":1594130992201
+    },
+    {
+        "price":9260.3,
+        "quote_volume":463.015,
+        "base_volume":0.05,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299c343a02e4",
+        "timestamp":1594130969658
+    },
+    {
+        "price":9261.56,
+        "quote_volume":2568.230588,
+        "base_volume":0.2773,
+        "type":"buy",
+        "tradeID":"2c9f9f677323f5770173299c32114c09",
+        "timestamp":1594130969100
+    },
+    {
+        "price":9260.18,
+        "quote_volume":212.39435913,
+        "base_volume":0.02293631,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299b8fbe0275",
+        "timestamp":1594130927550
+    },
+    {
+        "price":9262.045,
+        "quote_volume":4203.116021,
+        "base_volume":0.4538,
+        "type":"sell",
+        "tradeID":"2c9f9f677323f5770173299b8f194692",
+        "timestamp":1594130927384
+    },
+    {
+        "price":9260.5,
+        "quote_volume":186.33579898,
+        "base_volume":0.02012157,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299ae3ae01e1",
+        "timestamp":1594130883502
+    },
+    {
+        "price":9261.21,
+        "quote_volume":6.95396475,
+        "base_volume":0.00075087,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd0173299ae08301dd",
+        "timestamp":1594130882691
+    },
+    {
+        "price":9264.67,
+        "quote_volume":232.67051356,
+        "base_volume":0.02511374,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299a1c400124",
+        "timestamp":1594130832447
+    },
+    {
+        "price":9262.52,
+        "quote_volume":693.63548097,
+        "base_volume":0.07488626,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299a0c80010c",
+        "timestamp":1594130828416
+    },
+    {
+        "price":9261.472,
+        "quote_volume":2203.3041888,
+        "base_volume":0.2379,
+        "type":"sell",
+        "tradeID":"2c9f9f677323f5770173299a0c2c3fb3",
+        "timestamp":1594130828326
+    },
+    {
+        "price":9261.25,
+        "quote_volume":116.10829125,
+        "base_volume":0.012537,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299993b800bc",
+        "timestamp":1594130797496
+    },
+    {
+        "price":9261.25,
+        "quote_volume":143.549375,
+        "base_volume":0.0155,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd0173299917160074",
+        "timestamp":1594130765590
+    },
+    {
+        "price":9261.21,
+        "quote_volume":853.87550474,
+        "base_volume":0.09219913,
+        "type":"buy",
+        "tradeID":"2c9f9f67731f65cd01732998e5c90030",
+        "timestamp":1594130752969
+    },
+    {
+        "price":9261.21,
+        "quote_volume":6.99147265,
+        "base_volume":0.00075492,
+        "type":"sell",
+        "tradeID":"2c9f9f67731f65cd01732998e3de0029",
+        "timestamp":1594130752478
+    },
+    {
+        "price":9261.23,
+        "quote_volume":1395.667361,
+        "base_volume":0.1507,
+        "type":"sell",
+        "tradeID":"2c9f9f677323f57701732998e38934ee",
+        "timestamp":1594130752391
+    }
+]
+```

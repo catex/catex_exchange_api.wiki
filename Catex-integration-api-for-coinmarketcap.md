@@ -80,14 +80,14 @@ Response Description:
 
 | Field  | Description |
 | ------------- | ------------- |
-| name  | The asset name |
-| unified_cryptoasset_id  | The coinmarketcap cryptoasset_id |
-| can_withdraw  | The asset can withdraw or not |
-| can_deposit  | The asset can deposit or not |
-| maker_fee  | The asset maker fee |
-| taker_fee  | The asset taker fee |
-| min_withdraw  | The asset min withdraw limitation |
-| max_withdraw  | The asset max withdraw limitation |
+| name  | Full name of cryptocurrency |
+| unified_cryptoasset_id  | Unique ID of cryptocurrency assigned by Unified Cryptoasset ID |
+| can_withdraw  | Identifies whether withdrawals are enabled or disabled |
+| can_deposit  | Identifies whether deposits are enabled or disabled |
+| maker_fee  | Fees applied when liquidity is added to the order book. |
+| taker_fee  | Fees applied when liquidity is removed from the order book. |
+| min_withdraw  | Identifies the single minimum withdrawal amount of a cryptocurrency. |
+| max_withdraw  | Identifies the single maximum withdrawal amount of a cryptocurrency. |
 
 
 Example: 

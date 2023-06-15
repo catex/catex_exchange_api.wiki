@@ -12,14 +12,11 @@ Parameter:
 | Name  | Value (Example) | Mandatory | Descriptioin |
 | ------------- | ------------- |------------- |------------- |
 | market  | ETH/BTC | Yes  | The market you want to get trading history. |
-| start  | 1558001101 | No  | Trading start timestamp, If set only trades created after the start time will be returned|
-| end  |  1558001599 | No  | Trading end timestamp. If set only trades before the end time will be returned |
 | limit  | 20 | No  | Limit the number of returned trades. Default to 20, max is 100 |
-| orderby  | asc/desc | No  |  Default is desc order by time |
 
 Request Url: https://www.catex.io/api/trading/history?market=ETH/BTC
 
-Or Request Url with parameters: https://www.catex.io/api/trading/history?market=ETH/BTC&limit=100&orderby=asc
+Or Request Url with parameters: https://www.catex.io/api/trading/history?market=ETH/BTC&limit=100
 
 Response type: JSON Array
 

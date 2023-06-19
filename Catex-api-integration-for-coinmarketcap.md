@@ -18,15 +18,15 @@ Response Description:
 
 | Field  | Description |
 | ------------- | ------------- |
-| tradingPairs  | Identifier of a ticker with delimiter to separate base/quote, eg. BTC_USDT (Price of BTC is quoted in USDT) |
-| LastPrice  | Last transacted price of base currency based on given quote currency |
-| highestPrice24h  | Highest price of base currency based on given quote currency in the last 24-hrs |
-| lowestPrice24h  | Lowest price of base currency based on given quote currency in the last 24-hrs |
-| highestBid  | Highest bid price of base currency based on given quote currency |
-| lowestAsk  | Lowest Ask price of base currency based on given quote currency |
-| priceChangePercent24h  | 24-hr % price change of market pair, for example, if this field value is 3.2, it means the change is 3.2% |
-| quoteVolume24h  | 24-hr volume of market pair denoted in QUOTE currency, Let's say if the pair is BTC_USDT, this filed means USDT volume |
-| baseVolume24h  | 24-hr volume of market pair denoted in BASE currency, Let's say if the pair is BTC_USDT, this filed means BTC volume|
+| trading_pairs  | Identifier of a ticker with delimiter to separate base/quote, eg. BTC_USDT (Price of BTC is quoted in USDT) |
+| last_price  | Last transacted price of base currency based on given quote currency |
+| highest_price_24h  | Highest price of base currency based on given quote currency in the last 24-hrs |
+| lowest_price_24h  | Lowest price of base currency based on given quote currency in the last 24-hrs |
+| highest_bid  | Highest bid price of base currency based on given quote currency |
+| lowest_ask  | Lowest Ask price of base currency based on given quote currency |
+| price_change_percent_24h  | 24-hr % price change of market pair, for example, if this field value is 3.2, it means the change is 3.2% |
+| quote_volume  | 24-hr volume of market pair denoted in QUOTE currency, Let's say if the pair is BTC_USDT, this filed means USDT volume |
+| base_volume  | 24-hr volume of market pair denoted in BASE currency, Let's say if the pair is BTC_USDT, this filed means BTC volume|
 
 
 

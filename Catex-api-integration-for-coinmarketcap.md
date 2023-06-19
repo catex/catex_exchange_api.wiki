@@ -37,27 +37,45 @@ GET https://www.catex.io/api/cmc/summary
 
 # Response
 [
+  
     {
-        "highestBid":9243.62,
-        "highestPrice24h":9371.17,
-        "LastPrice":9245.07,
-        "lowestAsk":9245.8,
-        "priceChangePercent24h":0.55,
-        "lowestPrice24h":9183.53,
-        "tradingPairs":"BTC_USDT",
-        "quoteVolume24h":4430372.58728608,
-        "baseVolume24h":477.52566645
+        "trading_pairs":"ETH_BTC",
+        "base_currency":"ETH",
+        "lowest_price_24h":0.06513,
+        "quote_volume":60.271177725,
+        "base_volume":922.4878,
+        "price_change_percent_24h":-0.28,
+        "lowest_ask":0.06528,
+        "highest_price_24h":0.06561,
+        "quote_currency":"BTC",
+        "highest_bid":0.06527,
+        "last_price":0.06527
     },
     {
-        "highestBid":236.34,
-        "highestPrice24h":243.21,
-        "LastPrice":236.43,
-        "lowestAsk":236.43,
-        "priceChangePercent24h":1.28,
-        "lowestPrice24h":233,
-        "tradingPairs":"ETH_USDT",
-        "quoteVolume24h":1455552.94622819,
-        "baseVolume24h":6116.31383643
+        "trading_pairs":"ETH_USDT",
+        "base_currency":"ETH",
+        "lowest_price_24h":1715.21,
+        "quote_volume":1281160.396952,
+        "base_volume":740.8255,
+        "price_change_percent_24h":-0.53,
+        "lowest_ask":1725.24,
+        "highest_price_24h":1747.21,
+        "quote_currency":"USDT",
+        "highest_bid":1725.22,
+        "last_price":1725.24
+    },
+    {
+        "trading_pairs":"BTC_USDT",
+        "base_currency":"BTC",
+        "lowest_price_24h":26257.49,
+        "quote_volume":1207843.23510995,
+        "base_volume":45.625445,
+        "price_change_percent_24h":-0.27,
+        "lowest_ask":26429.27,
+        "highest_price_24h":26688.3,
+        "quote_currency":"USDT",
+        "highest_bid":26429.24,
+        "last_price":26429.25
     }
 ]
 ```

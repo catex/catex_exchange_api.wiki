@@ -4,15 +4,14 @@ _This page show the Websocket api currently are supported by Catex, which includ
 Websocket URL: **wss://www.catex.io/stream**
 
 
-# _Get orders (buy or sell) for a specific trading pair_
+## 1. Get orders (buy or sell) for a specific trading pair
 
 Topic/Destination:  /topic/order/{type}/{pair} 
 
-For example: for BTC/USDT pair, 
-buy orders: /topic/order/buy/BTC/USDT  
-sell orders: /topic/order/sell/BTC/USDT
-
 ```
+For example: for BTC/USDT pair, and get the buy orders: **/topic/order/buy/BTC/USDT  **
+
+
 Response type: JSON Object
 
 # Response if there is new data

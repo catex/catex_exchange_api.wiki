@@ -3,7 +3,8 @@ _This page show the Websocket api currently are supported by Catex, which includ
 
 Websocket URL: **wss://www.catex.io/stream**
 
-1. Get orders (buy or sell) for a specific trading pair
+
+**Get orders (buy or sell) for a specific trading pair**
 
 Topic/Destination:  **/topic/order/{type}/{pair} **
 
@@ -73,3 +74,4 @@ Response type: JSON Object
         "total":944.9567336
     }
 ]
+***

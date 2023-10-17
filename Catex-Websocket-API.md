@@ -9,7 +9,7 @@ Websocket URL: **wss://www.catex.io/stream**
 Topic/Destination:  /topic/order/{type}/{pair} 
 
 ```
-For example: for BTC/USDT pair, and get the buy orders: **/topic/order/buy/BTC/USDT**
+For example: for BTC/USDT pair, and get the buy orders, the topic should be: /topic/order/buy/BTC/USDT
 
 
 Response type: JSON Object
@@ -73,4 +73,22 @@ Response type: JSON Object
         "total":944.9567336
     }
 ]
-***
+
+
+## 2. Get latest trades for a specific trading pair
+
+Topic/Destination:  /topic/trading/{pair} 
+
+```
+For example: for BTC/USDT pair, the topic should be: /topic/trading/BTC/USDT
+
+Response type: JSON Object
+
+# Response if there is new data
+
+{
+    "price":28499.1,
+    "amount":0.0384,
+    "type":"BUY",
+    "createTime":"2023-10-17 08:05:50"
+}

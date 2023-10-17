@@ -11,8 +11,8 @@ For example: for BTC/USDT pair,
 buy orders: /topic/order/buy/BTC/USDT  
 sell orders: /topic/order/sell/BTC/USDT
 
+```
 Response type: JSON Object
-
 
 # Response if there is new data
 [

@@ -9,7 +9,7 @@ Websocket URL: **wss://www.catex.io/stream**
 Topic/Destination:  /topic/order/{type}/{pair} 
 
 ```
-For example: for BTC/USDT pair, and get the buy orders: **/topic/order/buy/BTC/USDT  **
+For example: for BTC/USDT pair, and get the buy orders: **/topic/order/buy/BTC/USDT**
 
 
 Response type: JSON Object

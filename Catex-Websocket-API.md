@@ -1,4 +1,4 @@
-_This API is used for get all currencies listing for specific based currency. for example, if we want get all currencies listing based on BTC. We could use this API (base currency could be get by this api :https://github.com/catex/catex_exchange_api/wiki/Acquire-all-based-currency)_
+_This page show the Websocket api currently are supported by Catex, which include: Orders, Trades and KLines  (All the Websocket API can be get by this url :https://github.com/catex/catex_exchange_api/wiki/Catex-Websocket-API)_
 ***
 
 

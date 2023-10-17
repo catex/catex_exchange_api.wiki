@@ -73,7 +73,7 @@ Response type: JSON Object
         "total":944.9567336
     }
 ]
-
+```
 
 ## 2. Get latest trades for a specific trading pair
 
@@ -92,3 +92,4 @@ Response type: JSON Object
     "type":"BUY",
     "createTime":"2023-10-17 08:05:50"
 }
+```

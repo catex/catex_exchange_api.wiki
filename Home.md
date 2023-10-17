@@ -15,4 +15,4 @@ Currently only market API are available. The account API and trading API will be
 * [Acquire CATT total and circulating supply](https://github.com/catex/catex_exchange_api/wiki/Acquire-CATT-total-and-circulating-supply)
 * [Acquire trading pairs' order book](https://github.com/catex/catex_exchange_api/wiki/Acquire-trading-pairs'-order-book)
 * [Acquire a specific trading pair's trading history](https://github.com/catex/catex_exchange_api/wiki/Acquire-a-specific-trading-pair's-trading-history)
-
+* [Catex Websocket API](https://github.com/catex/catex_exchange_api/wiki/Catex-Websocket-API

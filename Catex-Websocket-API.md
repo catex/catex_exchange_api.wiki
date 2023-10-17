@@ -1,107 +1,70 @@
 _This page show the Websocket api currently are supported by Catex, which include: Orders, Trades and KLines  (All the Websocket API can be get by this url :https://github.com/catex/catex_exchange_api/wiki/Catex-Websocket-API)_
 ***
 
+Websocket URL: **wss://www.catex.io/stream**
 
-Request description: Acquire all currencies for specific based currency
+1. Get orders (buy or sell) for a specific trading pair
 
-Request type: GET
+Topic/Destination:  **/topic/order/{type}/{pair} **
 
-Signature required: No
+For example: for BTC/USDT pair, then the buy orders: /topic/order/buy/BTC/USDT  and the sell orders: /topic/order/sell/BTC/USDT
 
-Parameter: 
-
-| Name  | Value (Example)  | Mandatory |
-| ------------- | ------------- |------------- |
-| baseCurrency  | BTC or ETH or USDT or DOGE | Yes  |
-
-
-Request Url: https://www.catex.io/api/token/currency?baseCurrency=BTC
-
-Example: 
-```
-# Request
-GET https://www.catex.io/api/token/baseCurrency?baseCurrency=BTC
-
-# Response
-{
-    "code": 0, 
-    "data": [
-        {
-            "currency": "CRPT", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "LTC", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "QTUM", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "BCH", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "UBEX", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "IOST", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "ZCN", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "CEEK", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "ETC", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "JADE", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "MAN", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "SNTR", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "DASH", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "CATT", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "BTM", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "ZIL", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "ETH", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "DOGE", 
-            "baseCurrency": "BTC"
-        }, 
-        {
-            "currency": "OMG", 
-            "baseCurrency": "BTC"
-        }
-    ], 
-    "message": null
-}
+# Response if there is new data
+[
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28380.39,
+        "amount":0.04616,
+        "total":1310.0388024
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28377.19,
+        "amount":0.06993,
+        "total":1984.4168967
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28372.8,
+        "amount":0.00731,
+        "total":207.405168
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28371.34,
+        "amount":0.01094,
+        "total":310.3824596
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28369.13,
+        "amount":0.0054,
+        "total":153.193302
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28368.94,
+        "amount":0.00309,
+        "total":87.6600246
+    },
+    {
+        "coinCode":"BTC",
+        "baseCoinCode":"USDT",
+        "type":"BUY",
+        "price":28368.56,
+        "amount":0.03331,
+        "total":944.9567336
+    }
+]
